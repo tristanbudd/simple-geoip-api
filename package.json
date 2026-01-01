@@ -1,0 +1,28 @@
+{
+  "name": "simple-geoip-api",
+  "version": "1.0.0",
+  "description": "Simple REST API for IP geolocation, ASN lookup, and privacy detection (VPN/VPS/Tor/hosting)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "geoip",
+    "ip-lookup",
+    "geolocation",
+    "asn",
+    "vpn-detection",
+    "tor-detection"
+  ],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "maxmind": "^5.0.0",
+    "whois-json": "^2.0.4"
+  }
+}
